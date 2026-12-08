@@ -14,6 +14,7 @@ services:
       - key: GOOGLE_CLIENT_ID
         value: 62648797552-5e4urfueuiqp2n7veq7nsbjmom2coknt.apps.googleusercontent.com
       - key: APPS_SCRIPT_URL
+        value: https://script.google.com/macros/s/AKfycbx4rvlW9JRdZRYvL97kvinxURn_tD3CJPGdVVLlv7jBaFYytjjRyS0ytnRqN9Mc2GvJfg/exec
         sync: false
       - key: AUTO_HYDRATE_FROM_SHEET
         value: "true"

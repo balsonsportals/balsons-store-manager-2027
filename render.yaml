@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: balsons-jtrwf-store-portal
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: "npm start"
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: GOOGLE_CLIENT_ID
+        value: 62648797552-5e4urfueuiqp2n7veq7nsbjmom2coknt.apps.googleusercontent.com
+      - key: APPS_SCRIPT_URL
+        sync: false
+      - key: AUTO_HYDRATE_FROM_SHEET
+        value: "true"
+      - key: MANDATORY_DUAL_SYNC
+        value: "true"

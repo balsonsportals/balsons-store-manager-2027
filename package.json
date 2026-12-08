@@ -1,0 +1,22 @@
+{
+  "name": "balsons-jtrwf-store-portal",
+  "version": "1.0.0",
+  "description": "BALSONS JTRWF Online Store Portal with Mandatory Dual Sync & Dual Recording between Portal DB and Google Sheets",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [
+    "balsons",
+    "store-portal",
+    "inventory",
+    "google-sheets",
+    "dual-sync"
+  ],
+  "license": "PROPRIETARY"
+}
